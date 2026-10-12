@@ -15,7 +15,6 @@ Run the following commands in order from the terminal:
 2. Run the ETL pipeline to load all data:
    python etl.py
 
-3. Verify the results by running all cells in test.ipynb
 
 ## Files in the Repository
 - sql_queries.py: All SQL statements for dropping, creating, and inserting 
@@ -23,7 +22,6 @@ Run the following commands in order from the terminal:
 - create_tables.py: Drops any existing tables and creates the five tables fresh.
 - etl.py: Ingests raw JSON log and song files and loads them into the five 
   relational tables.
-- test.ipynb: Sanity checks to verify tables were created and populated correctly.
 
 ## Schema Design
 
